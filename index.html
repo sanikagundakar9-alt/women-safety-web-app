@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women Safety App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+
+    <h2>Women Safety</h2>
+
+    <ul>
+      <li>🏠 Home</li>
+      <li>📍 Live Location</li>
+      <li>📞 Emergency</li>
+      <li>⚙ Settings</li>
+    </ul>
+
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <h1>Women Safety App</h1>
+
+    <!-- SOS Section -->
+    <div class="card">
+
+      <button id="sosBtn">
+        SOS EMERGENCY
+      </button>
+
+      <p id="location">
+        Your location appears here
+      </p>
+
+      <!-- Google Map -->
+      <div id="map"></div>
+
+    </div>
+
+    <!-- Emergency Contacts -->
+    <div class="card">
+
+      <h2>Emergency Contacts</h2>
+
+      <button onclick="callPolice()">
+        Police - 100
+      </button>
+
+      <button onclick="callWomenHelpline()">
+        Women Helpline - 1091
+      </button>
+
+      <button onclick="callAmbulance()">
+        Ambulance - 108
+      </button>
+
+    </div>
+
+    <!-- Extra Features -->
+    <div class="card">
+
+      <h2>Quick Features</h2>
+
+      <button onclick="shareLocation()">
+        Share Location
+      </button>
+
+      <button onclick="fakeCall()">
+        Fake Call
+      </button>
+
+      <button onclick="playSiren()">
+        Play Siren
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Siren Sound -->
+  <audio id="sirenAudio">
+    <source src="https://www.soundjay.com/misc/sounds/siren.wav" type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

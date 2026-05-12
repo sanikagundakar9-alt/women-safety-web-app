@@ -1,0 +1,128 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial;
+  display:flex;
+  background:#ffe6ee;
+}
+
+/* Sidebar */
+
+.sidebar{
+  width:250px;
+  height:100vh;
+  background:#d1004b;
+  color:white;
+  padding:30px;
+  position:fixed;
+}
+
+.sidebar h2{
+  margin-bottom:40px;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar ul li{
+  margin:25px 0;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* Main */
+
+.main{
+  margin-left:270px;
+  padding:40px;
+  width:100%;
+}
+
+.main h1{
+  color:#d1004b;
+  margin-bottom:30px;
+}
+
+/* Cards */
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  margin-bottom:25px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+
+button{
+  background:red;
+  color:white;
+  border:none;
+  padding:15px 25px;
+  margin:10px 0;
+  font-size:18px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:darkred;
+}
+
+/* SOS Button */
+
+#sosBtn{
+  width:300px;
+  height:80px;
+  font-size:28px;
+  display:block;
+  margin:auto;
+}
+
+/* Location */
+
+#location{
+  margin-top:20px;
+  font-size:20px;
+  text-align:center;
+}
+
+/* Map */
+
+#map{
+  width:100%;
+  height:350px;
+  margin-top:20px;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  body{
+    flex-direction:column;
+  }
+
+  .sidebar{
+    width:100%;
+    height:auto;
+    position:relative;
+  }
+
+  .main{
+    margin-left:0;
+  }
+
+  #sosBtn{
+    width:100%;
+  }
+
+}
